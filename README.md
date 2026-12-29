@@ -20,7 +20,7 @@ It includes these features:
 |---------|-------|-----------|---------|----------------------------------------------|
 | 1.0.x   | 12.4  | 8.1 – 8.3 | ≥ 1.3.7 | Form, Extbase, Powermail, Custom Integration |
 | 1.0.3   | 12.4 – 13.4 | 8.1 – 8.3 | ≥ 1.3.7 | Form, Extbase, Powermail, Custom Integration |
-| 2.0.0   | 13.4  | 8.2 – 8.3 | ≥ 1.3.7 | Form, Extbase, Powermail, Custom Integration |
+| 2.0.x   | 13.4  | 8.2 – 8.5 | ≥ 1.3.7 | Form, Extbase, Powermail, Custom Integration |
 
 
 ## FAQ

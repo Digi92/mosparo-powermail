@@ -20,10 +20,10 @@
         "spamprevention"
     ],
     "require": {
-        "php": ">= 8.2 < 8.5",
+        "php": ">= 8.2 < 8.6",
         "typo3/cms-core": "^13.4",
         "typo3/cms-form": "^13.4",
-        "denkwerk/mosparo-form": "^1.0",
+        "denkwerk/mosparo-form": "^1.0 || ^2.0",
         "in2code/powermail": "^13.2.0"
     },
     "autoload": {
