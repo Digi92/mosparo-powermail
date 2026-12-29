@@ -23,7 +23,7 @@ use In2code\Powermail\Domain\Model\Field as PowerMailField;
  */
 class Field extends PowerMailField
 {
-    protected string $txMosparopowermailSelectedProject;
+    protected string $txMosparopowermailSelectedProject = 'default';
 
     public function getTxMosparopowermailSelectedProject(): string
     {

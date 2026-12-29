@@ -117,7 +117,7 @@ class MosparoCaptchaMethod extends AbstractMethod
             $action = $GLOBALS['TYPO3_REQUEST']->getQueryParams()['tx_powermail_pi1']['action'] ?? [];
 
             if ($action === 'optinConfirm' &&
-                $this->flexForm['settings']['flexform']['main']['optin'] === '1'
+                ($this->flexForm['settings']['flexform']['main']['optin'] ?? '') === '1'
             ) {
                 $skip = true;
             }
@@ -126,7 +126,7 @@ class MosparoCaptchaMethod extends AbstractMethod
                     $action === 'create' ||
                     $action === 'checkCreate'
                 ) &&
-                $this->flexForm['settings']['flexform']['main']['confirmation'] === '1'
+                ($this->flexForm['settings']['flexform']['main']['confirmation'] ?? '') === '1'
             ) {
                 $skip = true;
             }
