@@ -12,8 +12,9 @@ $columns = [
         'config' => [
             'type' => 'select',
             'renderType' => 'selectSingle',
-            'items' => [],
-            'itemsProcFunc' => Mahou\MosparoPowermail\UserFunctions\FormEngine\ProjectsItemsProcFunc::class . '->itemsProcFunc',
+            'items' => [
+                ['label' => 'Default', 'value' => 'default'],
+            ],
             'default' => 'default'
         ]
     ]

@@ -17,3 +17,20 @@ Before these projects can be selected by editors in TYPO3, they need to be confi
 
 
 
+
+.. _add-additional-projects-to-powermail:
+
+Add projects to the project dropdown of powermail fields
+========================================================
+By default, the "Project" dropdown of the mosparo field only contains the "default" project.
+To add your additional projects to the dropdown, add the following to your :file:`page.tsconfig`:
+
+..  code-block:: typoscript
+    :caption: EXT:site_package/Configuration/Sets/SitePackage/page.tsconfig
+
+    TCEFORM.tx_powermail_domain_model_field.tx_mosparopowermail_selected_project.addItems {
+        EXAMPLE = Example
+    }
+
+..  note::
+   | Replace "**EXAMPLE**" with the identifier of the project you previously added.
